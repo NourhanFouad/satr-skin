@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://nourhanfouad.github.io/satr-skin/sitemap.xml
